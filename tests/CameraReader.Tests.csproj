@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../CameraReader/CognexCamera.cs" Link="CognexCamera.cs" />
+    <Compile Include="../CameraReader/CognexCamera.Network.cs" Link="CognexCamera.Network.cs" />
+    <Compile Include="../CameraReader/CognexFtp.cs" Link="CognexFtp.cs" />
+    <Compile Include="../CameraReader/LivePreview.cs" Link="LivePreview.cs" />
+    <Compile Include="../CameraReader/CognexHmi.cs" Link="CognexHmi.cs" />
+    <Compile Include="../CameraReader/CameraFrame.cs" Link="CameraFrame.cs" />
+    <Compile Include="../CameraReader/CameraAddressStore.cs" Link="CameraAddressStore.cs" />
+  </ItemGroup>
+</Project>
